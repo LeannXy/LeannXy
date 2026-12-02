@@ -48,7 +48,6 @@ I am dedicated to mastering full-stack web development. I focus on learning how 
 - Nov 25, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
 - Nov 22, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
 - Nov 20, 2026: pushed 1 commit to [LeannXy/Project_Management](https://github.com/LeannXy/Project_Management).
-- Oct 31, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
