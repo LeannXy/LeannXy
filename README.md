@@ -45,11 +45,12 @@ I am dedicated to mastering full-stack web development. I focus on learning how 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 6, 2026: pushed 1 commit to [LeannXy/nginx](https://github.com/LeannXy/nginx).
+- Dec 6, 2026: created a branch in [LeannXy/nginx](https://github.com/LeannXy/nginx).
+- Dec 4, 2026: created a branch in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 - Dec 4, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 - Dec 3, 2026: created a branch in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 - Nov 25, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
-- Nov 22, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
-- Nov 20, 2026: pushed 1 commit to [LeannXy/Project_Management](https://github.com/LeannXy/Project_Management).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
