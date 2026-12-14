@@ -45,12 +45,12 @@ I am dedicated to mastering full-stack web development. I focus on learning how 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 11, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 11, 2026: created a branch in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 10, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 11, 2026: merged pull request [#8](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 11, 2026: opened pull request [#8](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 9, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: merged pull request [#13](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: opened pull request [#13](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: created a branch in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: merged pull request [#12](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 14, 2026: opened pull request [#12](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
