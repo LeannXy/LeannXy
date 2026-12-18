@@ -45,12 +45,12 @@ I am dedicated to mastering full-stack web development. I focus on learning how 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 17, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 16, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
+- Dec 17, 2026: pushed 1 commit to [LeannXy/myfinance](https://github.com/LeannXy/myfinance).
 - Dec 15, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 - Dec 16, 2026: merged pull request [#15](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 - Dec 16, 2026: opened pull request [#15](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 14, 2026: created a branch in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 14, 2026: pushed 1 commit to [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
-- Dec 15, 2026: merged pull request [#14](https://github.com/LeannXy/EOhub) in [LeannXy/EOhub](https://github.com/LeannXy/EOhub).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
