@@ -45,12 +45,12 @@ I am dedicated to mastering full-stack web development. I focus on learning how 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 23, 2026: closed issue [#1](https://github.com/LeannXy/nginx/issues/1) in [LeannXy/nginx](https://github.com/LeannXy/nginx).
+- Dec 23, 2026: opened issue [#1](https://github.com/LeannXy/nginx/issues/1) in [LeannXy/nginx](https://github.com/LeannXy/nginx).
 - Dec 18, 2026: pushed 1 commit to [LeannXy/myfinance](https://github.com/LeannXy/myfinance).
 - Dec 17, 2026: created a branch in [LeannXy/myfinance](https://github.com/LeannXy/myfinance).
 - Dec 17, 2026: pushed 1 commit to [LeannXy/myfinance](https://github.com/LeannXy/myfinance).
 - Dec 6, 2026: pushed 1 commit to [LeannXy/nginx](https://github.com/LeannXy/nginx).
-- Dec 6, 2026: created a branch in [LeannXy/nginx](https://github.com/LeannXy/nginx).
-- Nov 25, 2026: pushed 1 commit to [LeannXy/Zorie](https://github.com/LeannXy/Zorie).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
